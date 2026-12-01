@@ -9,6 +9,10 @@
     --color-secondary: #ffffff;
     --accent-color: #000000;
 }
+body{
+    overflow-x: hidden;
+
+}
 
 /* ---------- Header ---------- */
 
